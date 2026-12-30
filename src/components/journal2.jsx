@@ -1,8 +1,6 @@
 import { MdKeyboardArrowRight } from "react-icons/md";
 import { Link } from "react-router-dom";
 import Global from "../assets/journal/grjmp.jpg";
-import Admin from "../assets/journal/admin.png"
-
 
 const JournalsCol3 = () => {
   const journals = [
@@ -17,17 +15,6 @@ const JournalsCol3 = () => {
       imageHeight: "h-[150px]",
       imageWidth: "w-auto",
     },
-     {
-      id: 2,
-      image: Admin,
-       alt: "Nursing Administration",
-      path: "/journal/rjna",
-      title: "Nursing Administration Journal",
-      description:
-        "Our journal stands at a pivotal moment in the evolution of nursing administration research.",
-      imageHeight: "h-[150px]",
-      imageWidth: "w-auto",
-    }
   ];
   const getCardMarginClasses = (index) => {
     const margins = [

@@ -75,6 +75,13 @@ const MultidisciplinaryJournal = () => {
       authors: "Nic Maurice College of Education",
     },
 
+    {
+      vol: "Vol 3 No. 1",
+      link: "https://drive.google.com/file/d/1N0le8DernEGsB3ASQGhhxyN2qJ_-04-V/view?usp=drive_link",
+      year: "2026",
+      authors: "Nic Maurice College of Education",
+    },
+
   ];
 
   // Animation variants - Fixed structure

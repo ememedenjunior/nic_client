@@ -94,6 +94,16 @@ const InnovationJournal = () => {
       abstract:
         "Regular physical activity should be considered a fundamental pillar of preventative healthcare, besides, the compelling evidence supporting the benefits of exercise in preventing chronic diseases, promoting mental well-being, and enhancing overall quality of life.,",
     },
+     {
+      vol: "Vol 9",
+      title:
+        "Ergonomic Practices among Nurses And its Impact on Work Output at Centrla Hosital Sapele, Delta State",
+      link: "https://drive.google.com/file/d/1kT7hO5rq-JuGL8f0jFiPcN6d6vEd_-3v/view?usp=drive_link",
+      year: "2026",
+      authors: "Ekpeku Praise Elohor",
+      abstract:
+        "Ergonomics has become a global concern on healthcare due to increasng need to promote a safe working space and protect healthcare workers from work related physical strain and promote performance. ",
+    },
   ];
 
   // Animation variants

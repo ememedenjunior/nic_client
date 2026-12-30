@@ -24,7 +24,7 @@ import { Link } from "react-router-dom";
 const NursingJournal = () => {
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedYear, setSelectedYear] = useState("All");
-  const [expandedSections, setExpandedSections] = useState({});
+  const [expandedSections, setExpandedSections] = useState({}); 
 
   const articles = [
     { vol: "Vol. 2 No. 1", link: "https://drive.google.com/file/d/1UXS9vTu51v21MCilhokOloR2f-BGqi85/view?usp=sharing", year: "2024" },
@@ -32,7 +32,8 @@ const NursingJournal = () => {
     { vol: "No. 013", link: "https://drive.google.com/file/d/1GnlHVApSoW8Fe3r9oFrpYrAEUxegOgfu/view?usp=drive_link", year: "2026" },
     { vol: "No. 014", link: "https://drive.google.com/file/d/1JlSmDpv2BfiaxAFDW25Y4MM7yevEhx6R/view?usp=drive_link", year: "2026" },
     { vol: "No. 015", link: "https://drive.google.com/file/d/1CskvsVdN9V_o11TFlrIcNJUSaTpb4p3h/view?usp=drive_link", year: "2026" },
-
+    { vol: "No. 016", link: "https://drive.google.com/file/d/1po36UZrkYovFX8c65CmpMm5DHow2JgQa/view?usp=drive_link", year: "2026" },
+    { vol: "No. 017", link: "https://drive.google.com/file/d/1raf0n_UtmrdE3WE6buSPbJsiTBcg_B0Y/view?usp=drive_link", year: "2026" },
   ];
 
   // Animation variants

@@ -52,7 +52,9 @@ const ProfessionalJournal = () => {
     { vol: "Ipnj 2011", link: "https://drive.google.com/file/d/1im2wILt9gu2GyDf5mjYIFElDaSOtllyM/view?usp=sharing", year: "2011", type: "Archive", downloads: "2.7k" },
     { vol: "Ipnj 2026, No. 1000", link: "https://drive.google.com/file/d/11oQBSYH43ShjvWnlvzIi-UphGb1_9-Hj/view?usp=drive_link", year: "2026", type: "Special Issue", downloads: "150" },
     { vol: "Ipnj 2026, No. 1001", link: "https://drive.google.com/file/d/1fvDNn_74e_dHmaFBYQP4tZYiCodkqATg/view?usp=drive_link", year: "2026", type: "Special Issue", downloads: "120" },
-    { vol: "Ipnj 2026, No. 2", link: " https://drive.google.com/file/d/1pK69wWlJUhsIL7n5y43JL9QRoL5uMfQd/view?usp=drive", year: "2026", type: "Research Article", downloads: "1" }
+    { vol: "Ipnj 2026, No. 2", link: " https://drive.google.com/file/d/1pK69wWlJUhsIL7n5y43JL9QRoL5uMfQd/view?usp=drive", year: "2026", type: "Research Article", downloads: "1" },
+    { vol: "Ipnj 2026, No. 1004", link: "https://drive.google.com/file/d/13nY-jpiK2Djfb7EF6KBPE65EI3ksc4QE/view?usp=drive_link", year: "2026", type: "Research Article", downloads: "1" }
+
   ];
 
   // Animation variants

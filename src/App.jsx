@@ -32,7 +32,6 @@ import MidwiferyJournal from "./Pages/journals/global";
 import ClinicalNursingJournal from "./Pages/journals/ClinicalNursingJournal";
 import MedicalSurgicalNursingJournal from "./Pages/journals/MedicalSurgical";
 import MaternalChildJournal from "./Pages/journals/MaternalJournal";
-import NursingAdminJournal from "./Pages/journals/NursingAdmin"
 import NSUNProfilePage from "./Pages/journals/Nsu";
 import ICVSPage from "./Pages/institute/Computer";
 import { AcademyPage } from "./Pages/Academy";
@@ -155,9 +154,6 @@ const App = () => {
           element={<MedicalSurgicalNursingJournal />}
         />
         <Route path="/journal/isj-mchnr" element={<MaternalChildJournal />} />
-        <Route path="/journal/rjna" element={<NursingAdminJournal />} />
-
-        
 
         <Route path="/nsu" element={<NSUNProfilePage />} />
         <Route path="/icvs" element={<ICVSPage />} />
